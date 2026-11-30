@@ -76,8 +76,8 @@ title:
 - Borui Li (Developer of UW-CHI app)
 - Dillon Gyotoku
 - Eric Kammers (Participant of NSF REU)
-- Meera Rajeev Patel
-- Noelle So
+- [Meera Rajeev Patel](https://www.heraengineering.com/)
+- [Noelle So](https://www.heraengineering.com/)
 - Giovanna Woentono
 - Tianyi Wang
 - Fan Xu
