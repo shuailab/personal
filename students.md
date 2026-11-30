@@ -5,10 +5,6 @@ title:
 
 **PhD students (current)**
 
-- [Feng Lin](https://www.ryanflin.com/) 
-	* Qualify Exam passed in 02/2022
-- [Ekin Ugurel](https://ekinugurel.github.io/) (co-advised with Dr. Cynthia Chen) 
-	* Qualify Exam passed in 06/2022
 - [Congjing Zhang](https://rancyz.github.io/)
 - [Yuantao Wei](https://yuantaowei.github.io/)
 
