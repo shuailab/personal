@@ -16,7 +16,7 @@ title:
 - [Ekin Ugurel](https://ekinugurel.github.io/) (co-advised with Dr. Cynthia Chen) (graduated in 2026)
 	* Dissertation topic: "Behaviorally Informed Machine Learning for Human Mobility"
 	* First position: Assistant Professor, Department of Industrial Engineering, University of Houston
-- Ameer Hamza Shakur (graduated in 2023)
+- [Ameer Hamza Shakur](https://scholar.google.com/citations?user=ccjT1PEAAAAJ&hl=en) (graduated in 2023)
 	* Dissertation topic: "Learning Rule-based AI Models for Interpretable and Transparent Decision Makings"
 	* First position: Research Scientist at ThinkSense
 - Jingshuo Feng (graduated in 2021)
@@ -25,7 +25,7 @@ title:
 	* Current position: VP (Model/Anlys/Valid Officer) at Citibank
 - Xi Zhu (graduated in 2020, co-advised with Dr. Cynthia Chen)
 	* Dissertation topic: "Individual Preference Learning with Collaborative Learning Framework"
-- Aven Samareh (graduated in 2019)
+- [Aven Samareh](https://sites.google.com/view/avensamareh/home) (graduated in 2019)
 	* Dissertation topic: "Contemporary Health Monitoring and Biomarker Discovery by Integration of Patient Data and Disease Knowledge"
 	* Data Scientist Intern at Instacart
 	* Outstanding Female Engineer Award, Society of Women Engineers (SWE)'s at University of Washington
@@ -44,7 +44,7 @@ title:
 	* Research Intern at NEC Laboratories America, Inc.
 	* First position: Assistant Professor, Department of Industrial Engineering, University of Houston
 	* Current position: Associate Professor (with Tenure), Department of Industrial Engineering, University of Houston
-- Cao Xiao (graduated in 2016, co-advised with Dr. W. Art Chaovalitwongse)
+- [Cao Xiao](https://sites.google.com/view/danicaxiao/home) (graduated in 2016, co-advised with Dr. W. Art Chaovalitwongse)
 	* Dissertation topic: "Optimization and Machine Learning Methods for Medical and Healthcare Applications"
 	* Research Intern at IBM T.J. Watson Research Center
 	* Data Scientist Intern at LinkedIn
