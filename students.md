@@ -14,29 +14,21 @@ title:
 
 **PhD students (graduated)**
 
+- [Ryan Feng Lin](https://www.ryanflin.com/) (graduated in 2026)
+	* Dissertation topic: "Towards Trustworthy Personalized Machine Learning Systems under User-System Interactions"
+ 	* First position: Assistant Professor, Department of Industrial and Systems Engineering, Mississippi State University
+- [Ekin Ugurel](https://ekinugurel.github.io/) (co-advised with Dr. Cynthia Chen) (graduated in 2026)
+	* Dissertation topic: "Behaviorally Informed Machine Learning for Human Mobility"
+	* First position: Assistant Professor, Department of Industrial Engineering, University of Houston
+- Ameer Hamza Shakur (graduated in 2023)
+	* Dissertation topic: "Learning Rule-based AI Models for Interpretable and Transparent Decision Makings"
+	* First position: Research Scientist at ThinkSense
 - Jingshuo Feng (graduated in 2021)
 	* Dissertation topic: "Modeling Heterogeneous User Behavior in Interactive Systems by Graphical Model and Collaborative Learning"
 	* Research Intern in AI Platform at Kuaishou Technology 
 	* Current position: VP (Model/Anlys/Valid Officer) at Citibank
-- Mona Haghighi (graduated in 2016, USF)
-	* Dissertation topic: "Rule-based Risk Monitoring Systems for Complex Datasets"
-	* Recipient of the Dissertation Completion Award in 2015
-	* First position: Optimization Statistician at Citi
-	* Current position: Data Scientist at Amazon
-- Yan Jin (graduated in 2017)
-	* Dissertation topic: "Diagnostic Monitoring of High-dimensional Networked Systems"
-	* Finalist of INFORMS QSR 2015 best student paper competition
-	* Decision Science Professional Intern at Walt Disney Parks and Resorts U.S., Inc
-	* First position: Research Scientist at JD.com Research Lab, California, USA
-	* Current position: Machine Learning Engineer at Aibee Inc
-- Ying Lin (graduated in 2017, co-advised with Dr. Shan Liu)
-	* Dissertation topic: "Large-Scale Personalized Health Surveillance by Collaborative Modeling and Selective Sensing"
-	* The Lee B. Lusted Student Prize from the Society for Medical Decision Making (SMDM) in 2016
-	* Research Intern at NEC Laboratories America, Inc.
-	* First position: Assistant Professor, Department of Industrial Engineering, University of Houston
-	* Current position: Associate Professor (with Tenure), Department of Industrial Engineering, University of Houston
-- Yazhuo Liu (graduated in 2015, co-advised with Dr. Jose Zayas-Castro at USF)
-	* Dissertation topic: "Patient Population, Clinical Association, and Systems Efficiency in Healthcare Delivery System"
+- Xi Zhu (graduated in 2020, co-advised with Dr. Cynthia Chen)
+	* Dissertation topic: "Individual Preference Learning with Collaborative Learning Framework"
 - Aven Samareh (graduated in 2019)
 	* Dissertation topic: "Contemporary Health Monitoring and Biomarker Discovery by Integration of Patient Data and Disease Knowledge"
 	* Data Scientist Intern at Instacart
@@ -44,9 +36,18 @@ title:
 	* Graduate School's Fellowship for Excellence and Innovation Top Scholar Award at UW
 	* First position: Research Scientist at Convoy
 	* Current position: Senior Data & Applied Scientist/Tech Lead at Capacity, Supply Chain & Provisioning Microsoft Azure
-- Ameer Hamza Shakur (graduated in 2023)
-	* Dissertation topic: "Learning Rule-based AI Models for Interpretable and Transparent Decision Makings"
-	* First position: Research Scientist at ThinkSense
+- Yan Jin (graduated in 2017)
+	* Dissertation topic: "Diagnostic Monitoring of High-dimensional Networked Systems"
+	* Finalist of INFORMS QSR 2015 best student paper competition
+	* Decision Science Professional Intern at Walt Disney Parks and Resorts U.S., Inc
+	* First position: Research Scientist at JD.com Research Lab, California, USA
+	* Current position: Machine Learning Engineer at Aibee Inc
+- [Ying Lin](https://www.ie.uh.edu/faculty/lin) (graduated in 2017, co-advised with Dr. Shan Liu)
+	* Dissertation topic: "Large-Scale Personalized Health Surveillance by Collaborative Modeling and Selective Sensing"
+	* The Lee B. Lusted Student Prize from the Society for Medical Decision Making (SMDM) in 2016
+	* Research Intern at NEC Laboratories America, Inc.
+	* First position: Assistant Professor, Department of Industrial Engineering, University of Houston
+	* Current position: Associate Professor (with Tenure), Department of Industrial Engineering, University of Houston
 - Cao Xiao (graduated in 2016, co-advised with Dr. W. Art Chaovalitwongse)
 	* Dissertation topic: "Optimization and Machine Learning Methods for Medical and Healthcare Applications"
 	* Research Intern at IBM T.J. Watson Research Center
@@ -55,12 +56,18 @@ title:
 	* Graduate School's Fellowship for Excellence and Innovation Top Scholar Award at UW
 	* First position: Research Scientist at IBM T.J. Watson Research Center
 	* Past position: VP of AI/ML research at Relativity
-  * Current position: VP of AI at GE Healthcare
-- Xi Zhu (graduated in 2020, co-advised with Dr. Cynthia Chen)
-	* Dissertation topic: "Individual Preference Learning with Collaborative Learning Framework"
+	* Current position: VP of AI at GE Healthcare
+- Mona Haghighi (graduated in 2016, USF)
+	* Dissertation topic: "Rule-based Risk Monitoring Systems for Complex Datasets"
+	* Recipient of the Dissertation Completion Award in 2015
+	* First position: Optimization Statistician at Citi
+	* Current position: Data Scientist at Amazon
+- Yazhuo Liu (graduated in 2015, co-advised with Dr. Jose Zayas-Castro at USF)
+	* Dissertation topic: "Patient Population, Clinical Association, and Systems Efficiency in Healthcare Delivery System"
 
 **Master students**
 
+- Yoav Ackerman
 - Yi He
 - Ameer Hamza Shakur
 - Congjing Zhang
