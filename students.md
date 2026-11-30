@@ -12,7 +12,7 @@ title:
 
 - [Ryan Feng Lin](https://www.ryanflin.com/) (graduated in 2026)
 	* Dissertation topic: "Towards Trustworthy Personalized Machine Learning Systems under User-System Interactions"
- 	* First position: Assistant Professor, Department of Industrial and Systems Engineering, Mississippi State University
+	* First position: Assistant Professor, Department of Industrial and Systems Engineering, Mississippi State University
 - [Ekin Ugurel](https://ekinugurel.github.io/) (co-advised with Dr. Cynthia Chen) (graduated in 2026)
 	* Dissertation topic: "Behaviorally Informed Machine Learning for Human Mobility"
 	* First position: Assistant Professor, Department of Industrial Engineering, University of Houston
